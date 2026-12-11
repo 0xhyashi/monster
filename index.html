@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monster Rancher Advance</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+      position: relative;
+      overflow-x: hidden;
+      background: linear-gradient(
+        90deg,
+        #ffe4ed 0%,
+        #ffc1d2 18%,
+        #ff8fa9 45%,
+        #f65c80 65%,
+        #d83a62 82%,
+        #a31c45 100%
+      );
+    }
+
+    /* pixelated overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.55;
+      background:
+        repeating-linear-gradient(
+          0deg,
+          rgba(255,255,255,0.18) 0 22px,
+          rgba(255,255,255,0.00) 22px 44px
+        ),
+        repeating-linear-gradient(
+          90deg,
+          rgba(255,255,255,0.14) 0 22px,
+          rgba(255,255,255,0.00) 22px 44px
+        ),
+        repeating-linear-gradient(
+          0deg,
+          rgba(255,160,195,0.14) 0 14px,
+          rgba(240,80,130,0.08) 14px 28px,
+          rgba(150,30,65,0.12) 28px 42px,
+          rgba(255,255,255,0.06) 42px 56px
+        );
+      image-rendering: pixelated;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      color: #111;
+      text-transform: lowercase;
+    }
+
+    img {
+      display: block;
+      max-width: min(100%, 700px);
+      max-height: calc(100vh - 135px);
+      object-fit: contain;
+      height: auto;
+      margin: 0 auto;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>hello</h1>
+    <img src="eyeball.png" alt="Lime green eyeball">
+  </main>
+</body>
+</html>
